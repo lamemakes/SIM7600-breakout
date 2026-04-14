@@ -1,6 +1,6 @@
 # SIM7600 Breakout Board
 
-*Needs a cooler name, huh?*
+**⚠️ NOTE: Development of this project will continue on it's Codeberg repo, [check it out!](https://codeberg.org/lamemakes/SIM7600-breakout) ⚠️**
 
 ## TLDR
 
